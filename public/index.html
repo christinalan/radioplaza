@@ -19,12 +19,14 @@
     <title>Main Radio World</title>
   </head>
   <body style="font-family: monospace">
-    <div id="overlay" style="margin: 0 auto">
-      <button id="startButton" style="font-family: monospace">start</button>
-      <audio id="audio" autoplay controls muted style="display: none"></audio>
-      <a href="sendRadio.html">radio stream</a>
-    </div>
+    <div id="main">
+      <div id="overlay" style="margin: 0 auto">
+        <button id="startButton" style="font-family: monospace">start</button>
+        <audio id="audio" autoplay controls muted style="display: none"></audio>
+        <a href="sendRadio.html">radio stream</a>
+      </div>
 
+<<<<<<< Updated upstream
     <div id="blocker" style="position: fixed">
       <div id="instructions">
         <p style="font-size: 36px; color: white; padding: 20px">
@@ -42,5 +44,34 @@
     <!-- <script type="module" src="js/vector.js"></script> -->
     <script src="/socket.io/socket.io.js"></script>
     <script type="module" src="js/aggScript.js"></script>
+=======
+      <div id="blocker" style="position: fixed">
+        <div id="instructions">
+          <p style="font-size: 36px; color: white; padding: 20px">
+            Click start to play
+          </p>
+          <p style="color: white; padding: 20px">
+            Cursor: ESC<br />
+            Move: WASD<br />
+            Jump: SPACE<br />
+            Look: MOUSE
+          </p>
+        </div>
+      </div>
+
+      <div id="container">
+        <div class="radio-info" id="radio-info">
+          <p>Broadcasting From: <span id="location"></span></p>
+          <p>Frequency (Range): <span id="frequency"></span></p>
+          <p>Equipment: <span id="equip"></span></p>
+        </div>
+      </div>
+    </div>
+    <script src="/socket.io/socket.io.js"></script>
+
+    <!-- world app files all exist in "src" folder -->
+    <script type="module" src="./src/main_new.js"></script>
+    <!-- <script type="module" src="./zfuck/js/alt/main_doesnotwork.js"></script> -->
+>>>>>>> Stashed changes
   </body>
 </html>
